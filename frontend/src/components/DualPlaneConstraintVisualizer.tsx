@@ -198,11 +198,12 @@ export const DualPlaneConstraintVisualizer: React.FC = () => {
 
           {/* Family Cohesion Slider */}
           <div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+            <label htmlFor="family-expectation-slider" style={{ display: 'flex', justifyContent: 'space-between', fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
               <span>FAMILY EXPECTATION COHESION</span>
               <span style={{ color: 'var(--accent)', fontWeight: 600 }}>{familyAlignment}%</span>
-            </div>
+            </label>
             <input
+              id="family-expectation-slider"
               type="range"
               min="30"
               max="100"
