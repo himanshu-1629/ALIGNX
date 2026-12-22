@@ -46,7 +46,8 @@ export const SubNavStepper: React.FC<SubNavStepperProps> = ({
           const isDone = Boolean(completedStages?.[step.id]);
 
           return (
-            <div
+            <button
+              type="button"
               key={step.id}
               onClick={() => onSelectStep(step.id)}
               style={{
@@ -56,7 +57,13 @@ export const SubNavStepper: React.FC<SubNavStepperProps> = ({
                 cursor: 'pointer',
                 opacity: isActive ? 1 : 0.75,
                 whiteSpace: 'nowrap',
-                transition: 'all 0.2s ease'
+                transition: 'all 0.2s ease',
+                background: 'none',
+                border: 'none',
+                padding: 0,
+                font: 'inherit',
+                color: 'inherit',
+                textAlign: 'left'
               }}
               onMouseEnter={(e) => {
                 if (!isActive) e.currentTarget.style.opacity = '1';
@@ -99,7 +106,7 @@ export const SubNavStepper: React.FC<SubNavStepperProps> = ({
               {idx < steps.length - 1 && (
                 <span style={{ color: 'var(--border-subtle)', marginLeft: '12px' }}>—</span>
               )}
-            </div>
+            </button>
           );
         })}
       </div>
