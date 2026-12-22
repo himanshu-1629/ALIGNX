@@ -1494,10 +1494,11 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
 
             <form onSubmit={handleAddParent} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
               <div>
-                <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                <label htmlFor="new-relation-select" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                   RELATIONSHIP
                 </label>
                 <select
+                  id="new-relation-select"
                   value={newRelation}
                   onChange={(e) => setNewRelation(e.target.value as any)}
                   style={{
@@ -1517,10 +1518,11 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
               </div>
 
               <div>
-                <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                <label htmlFor="new-name-input" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                   FULL NAME
                 </label>
                 <input
+                  id="new-name-input"
                   type="text"
                   required
                   placeholder="e.g. Ramesh Singh"
@@ -1539,10 +1541,11 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
               </div>
 
               <div>
-                <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                <label htmlFor="new-email-input" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                   EMAIL ADDRESS (FOR SECURE PORTAL INVITE)
                 </label>
                 <input
+                  id="new-email-input"
                   type="email"
                   placeholder="e.g. parent@example.com"
                   value={newEmail}
@@ -1560,10 +1563,11 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
               </div>
 
               <div>
-                <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                <label htmlFor="new-budget-range" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                   ESTIMATED ANNUAL TUITION CEILING (₹{newBudget} LAKHS/YR)
                 </label>
                 <input
+                  id="new-budget-range"
                   type="range"
                   min={5}
                   max={40}
