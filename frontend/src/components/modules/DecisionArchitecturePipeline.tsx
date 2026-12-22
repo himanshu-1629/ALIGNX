@@ -503,7 +503,15 @@ export const DecisionArchitecturePipeline: React.FC<DecisionArchitecturePipeline
                   return (
                     <div
                       key={career.id}
+                      role="button"
+                      tabIndex={0}
                       onClick={() => onSelectCareer(career)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          onSelectCareer(career);
+                        }
+                      }}
                       className={`compact-top10-row ${isSelected ? 'is-selected' : ''}`}
                       title={`Rank #${idx + 1}: ${career.title} (${career.scores.overallScore}%)`}
                     >
