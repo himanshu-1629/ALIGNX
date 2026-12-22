@@ -440,7 +440,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <Coins size={15} color="var(--accent)" />
-                <label className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
+                <label htmlFor="annual-budget-range" className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
                   ANNUAL EDUCATION BUDGET
                 </label>
               </div>
@@ -450,6 +450,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             </div>
 
             <input
+              id="annual-budget-range"
               type="range"
               min="4"
               max="40"
@@ -539,7 +540,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <Clock size={15} color="var(--accent)" />
-                <label className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
+                <label htmlFor="preparation-horizon-range" className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
                   PREPARATION HORIZON
                 </label>
               </div>
@@ -549,6 +550,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             </div>
 
             <input
+              id="preparation-horizon-range"
               type="range"
               min="12"
               max="48"
