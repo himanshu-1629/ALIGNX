@@ -539,7 +539,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <Clock size={15} color="var(--accent)" />
-                <label className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
+                <label htmlFor="time-horizon-range" className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
                   PREPARATION HORIZON
                 </label>
               </div>
@@ -549,6 +549,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             </div>
 
             <input
+              id="time-horizon-range"
               type="range"
               min="12"
               max="48"
