@@ -152,10 +152,10 @@ export const DualPlaneConstraintVisualizer: React.FC = () => {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
           {/* Budget Constraint Key Group */}
           <div>
-            <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
+            <div id="capital-boundary-label" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
               CAPITAL BOUNDARY (ANNUAL)
-            </label>
-            <div style={{ display: 'flex', gap: '6px' }}>
+            </div>
+            <div role="group" aria-labelledby="capital-boundary-label" style={{ display: 'flex', gap: '6px' }}>
               {[
                 { id: 'low', label: '₹8L (CONSERVATIVE)' },
                 { id: 'mid', label: '₹18L (BALANCED)' },
@@ -175,10 +175,10 @@ export const DualPlaneConstraintVisualizer: React.FC = () => {
 
           {/* Mobility Constraint Key Group */}
           <div>
-            <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
+            <div id="mobility-radius-label" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
               GEOGRAPHIC MOBILITY RADIUS
-            </label>
-            <div style={{ display: 'flex', gap: '6px' }}>
+            </div>
+            <div role="group" aria-labelledby="mobility-radius-label" style={{ display: 'flex', gap: '6px' }}>
               {[
                 { id: 'domestic', label: 'DOMESTIC HUBS' },
                 { id: 'apac', label: 'APAC CORRIDOR' },
