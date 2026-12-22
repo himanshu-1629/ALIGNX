@@ -507,9 +507,9 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
           <div style={{ backgroundColor: 'var(--bg-surface)', padding: '20px 22px', border: '1px solid var(--border-hairline)' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
               <ShieldAlert size={15} color="var(--accent)" />
-              <label className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
+              <span className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
                 FAMILY RISK APPETITE
-              </label>
+              </span>
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '8px' }}>
