@@ -711,10 +711,11 @@ export const ParentInvitePortal: React.FC<ParentInvitePortalProps> = ({ token })
             </p>
 
             <div style={{ marginBottom: '20px' }}>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+              <label htmlFor="location-preference" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                 PREFERRED EDUCATION & WORK LOCATION
               </label>
               <select
+                id="location-preference"
                 value={locationPreference}
                 onChange={(e) => setLocationPreference(e.target.value)}
                 style={{
