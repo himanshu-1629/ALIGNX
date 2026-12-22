@@ -177,7 +177,15 @@ export const SessionResumeHud: React.FC<SessionResumeHudProps> = ({
         >
           {/* Step 1: Onboarding */}
           <div
+            role="button"
+            tabIndex={0}
             onClick={() => onResume('onboarding')}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onResume('onboarding');
+              }
+            }}
             style={{
               padding: '12px 14px',
               borderRadius: '0px',
@@ -198,7 +206,15 @@ export const SessionResumeHud: React.FC<SessionResumeHudProps> = ({
 
           {/* Step 2: Discovery */}
           <div
+            role="button"
+            tabIndex={0}
             onClick={() => onResume('discovery')}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onResume('discovery');
+              }
+            }}
             style={{
               padding: '12px 14px',
               borderRadius: '0px',
@@ -219,7 +235,15 @@ export const SessionResumeHud: React.FC<SessionResumeHudProps> = ({
 
           {/* Step 3: Aptitude */}
           <div
+            role="button"
+            tabIndex={0}
             onClick={() => onResume('aptitude')}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onResume('aptitude');
+              }
+            }}
             style={{
               padding: '12px 14px',
               borderRadius: '0px',
@@ -240,7 +264,15 @@ export const SessionResumeHud: React.FC<SessionResumeHudProps> = ({
 
           {/* Step 4: Parent Input */}
           <div
+            role="button"
+            tabIndex={0}
             onClick={() => onResume('parent')}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onResume('parent');
+              }
+            }}
             style={{
               padding: '12px 14px',
               borderRadius: '0px',
@@ -261,7 +293,15 @@ export const SessionResumeHud: React.FC<SessionResumeHudProps> = ({
 
           {/* Step 5: 5D Decision Dashboard */}
           <div
+            role="button"
+            tabIndex={0}
             onClick={() => onResume('dashboard')}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onResume('dashboard');
+              }
+            }}
             style={{
               padding: '12px 14px',
               borderRadius: '0px',
