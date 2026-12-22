@@ -597,10 +597,11 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
 
           {/* Quick Career Focus Switcher */}
           <div style={{ minWidth: '280px' }}>
-            <label className="tracking-widest-mono" style={{ fontSize: '0.65rem', color: 'var(--text-muted)', display: 'block', marginBottom: '6px' }}>
+            <label htmlFor="switch-spotlight-career" className="tracking-widest-mono" style={{ fontSize: '0.65rem', color: 'var(--text-muted)', display: 'block', marginBottom: '6px' }}>
               SWITCH SPOTLIGHT CAREER:
             </label>
             <select
+              id="switch-spotlight-career"
               value={spotlightOutcome.career.id}
               onChange={(e) => handleSelectFocused(e.target.value)}
               style={{
