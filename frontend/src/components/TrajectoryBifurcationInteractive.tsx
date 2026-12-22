@@ -66,10 +66,10 @@ export const TrajectoryBifurcationInteractive: React.FC = () => {
       >
         {/* Variable 1: Geography */}
         <div>
-          <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
+          <label id="variable-jurisdiction-label" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
             VARIABLE 01: ECONOMIC JURISDICTION
           </label>
-          <div style={{ display: 'flex', gap: '6px' }}>
+          <div role="group" aria-labelledby="variable-jurisdiction-label" style={{ display: 'flex', gap: '6px' }}>
             {(['Bangalore', 'Singapore', 'Dubai'] as const).map((loc) => (
               <button
                 key={loc}
@@ -85,10 +85,10 @@ export const TrajectoryBifurcationInteractive: React.FC = () => {
 
         {/* Variable 2: Specialization */}
         <div>
-          <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
+          <label id="variable-specialization-label" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
             VARIABLE 02: SPECIALIZATION
           </label>
-          <div style={{ display: 'flex', gap: '6px' }}>
+          <div role="group" aria-labelledby="variable-specialization-label" style={{ display: 'flex', gap: '6px' }}>
             {(['AI', 'Systems', 'Quantitative'] as const).map((dom) => (
               <button
                 key={dom}
@@ -104,10 +104,10 @@ export const TrajectoryBifurcationInteractive: React.FC = () => {
 
         {/* Variable 3: Higher Studies */}
         <div>
-          <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
+          <label id="variable-postgrad-label" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
             VARIABLE 03: POSTGRAD / MS (+2 YRS)
           </label>
-          <div style={{ display: 'flex', gap: '6px' }}>
+          <div role="group" aria-labelledby="variable-postgrad-label" style={{ display: 'flex', gap: '6px' }}>
             {[false, true].map((val) => (
               <button
                 key={String(val)}
