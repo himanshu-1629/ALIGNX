@@ -393,7 +393,7 @@ export const AptitudeModule: React.FC<AptitudeModuleProps> = ({
                 letterSpacing: '0.08em'
               }}
             >
-              0{currentIdx + 1} // {question.dimension.toUpperCase()}
+              0{currentIdx + 1} {/* // */} {question.dimension.toUpperCase()}
             </span>
             <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', color: 'var(--text-muted)' }}>
               VECTOR_TAG: {question.llmTag}
