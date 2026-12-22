@@ -276,7 +276,15 @@ export const CareerTwinModule: React.FC<CareerTwinModuleProps> = ({
           ].map((alt, i) => (
             <div
               key={i}
+              role="button"
+              tabIndex={0}
               onClick={() => onSelectCareer?.(alt.id)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  onSelectCareer?.(alt.id);
+                }
+              }}
               style={{
                 border: '1px solid var(--border-subtle)',
                 padding: '20px',
