@@ -817,9 +817,7 @@ export const DiscoveryModule: React.FC<DiscoveryModuleProps> = ({
             <strong style={{ color: 'var(--text-primary)' }}>{synthesisResults.secondaryArchetype.label}</strong>.
           </p>
 
-          {/* Archetype Breakdown Cards (NO EMOJIS — PURE NUMERIC MONOSPACE IDENTIFIERS) */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '14px', maxWidth: '880px', margin: '0 auto 40px' }}>
-            {synthesisResults.dimensions.map((dim, idx) => {
+          {synthesisResults.dimensions.map((dim, idx) => {
               const rankLabel = `0${idx + 1}`;
               const isDominant = idx === 0;
               const isSecondary = idx === 1;
@@ -873,7 +871,6 @@ export const DiscoveryModule: React.FC<DiscoveryModuleProps> = ({
                 </div>
               );
             })}
-          </div>
 
           <div style={{ display: 'flex', justifyContent: 'center', gap: '20px', flexWrap: 'wrap' }}>
             <button
