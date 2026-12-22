@@ -273,7 +273,16 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
             ].map(item => (
               <div
                 key={item.id}
+                role="button"
+                tabIndex={0}
                 onClick={() => handleStageChange(item.id)}
+                onKeyDown={e => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleStageChange(item.id);
+                  }
+                }}
+                aria-pressed={stage === item.id}
                 className={`alignx-key ${stage === item.id ? 'active' : ''}`}
                 style={{
                   flexDirection: 'column',
