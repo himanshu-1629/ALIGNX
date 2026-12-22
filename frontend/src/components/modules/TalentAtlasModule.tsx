@@ -2062,6 +2062,15 @@ export const TalentAtlasModule: React.FC<TalentAtlasModuleProps> = ({ onStartAss
       {/* Verified Data Sources Provenance Modal */}
       {isProvenanceModalOpen && (
         <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Verified Data Sources Provenance Modal"
+          tabIndex={-1}
+          onKeyDown={(e) => {
+            if (e.key === 'Escape') {
+              setIsProvenanceModalOpen(false);
+            }
+          }}
           style={{
             position: 'fixed',
             inset: 0,
