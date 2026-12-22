@@ -1539,11 +1539,12 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
               </div>
 
               <div>
-                <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                <label id="email-address-label" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                   EMAIL ADDRESS (FOR SECURE PORTAL INVITE)
                 </label>
                 <input
                   type="email"
+                  aria-labelledby="email-address-label"
                   placeholder="e.g. parent@example.com"
                   value={newEmail}
                   onChange={(e) => setNewEmail(e.target.value)}
