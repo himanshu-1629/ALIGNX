@@ -637,7 +637,15 @@ export const ParentInvitePortal: React.FC<ParentInvitePortalProps> = ({ token })
               ].map((opt) => (
                 <div
                   key={opt.id}
+                  role="button"
+                  tabIndex={0}
                   onClick={() => setPriority(opt.id as any)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      setPriority(opt.id as any);
+                    }
+                  }}
                   style={{
                     padding: '16px',
                     border: priority === opt.id ? '2px solid var(--accent)' : '1px solid var(--border-hairline)',
