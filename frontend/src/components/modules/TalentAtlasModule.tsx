@@ -927,7 +927,16 @@ export const TalentAtlasModule: React.FC<TalentAtlasModuleProps> = ({ onStartAss
                   return (
                     <div
                       key={st.id}
+                      role="button"
+                      tabIndex={0}
+                      aria-pressed={isSelected}
                       onClick={() => setSelectedStateId(st.id)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          setSelectedStateId(st.id);
+                        }
+                      }}
                       style={{
                         padding: '20px 22px',
                         backgroundColor: isSelected ? '#FFFFFF' : '#F9F8F5',
