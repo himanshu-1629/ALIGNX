@@ -66,6 +66,7 @@ export const AssessmentGateModal: React.FC<AssessmentGateModalProps> = ({
 
   return (
     <div
+      role="presentation"
       style={{
         position: 'fixed',
         top: 0,
@@ -84,6 +85,10 @@ export const AssessmentGateModal: React.FC<AssessmentGateModalProps> = ({
       onClick={onClose}
     >
       <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="assessment-gate-title"
+        tabIndex={-1}
         onClick={(e) => e.stopPropagation()}
         style={{
           width: '100%',
@@ -93,7 +98,8 @@ export const AssessmentGateModal: React.FC<AssessmentGateModalProps> = ({
           boxShadow: '0 24px 60px rgba(0, 0, 0, 0.25)',
           padding: '36px',
           position: 'relative',
-          borderRadius: '0px'
+          borderRadius: '0px',
+          outline: 'none'
         }}
         className="animate-fade-in"
       >
@@ -143,6 +149,7 @@ export const AssessmentGateModal: React.FC<AssessmentGateModalProps> = ({
 
         {/* Title */}
         <h2
+          id="assessment-gate-title"
           style={{
             fontFamily: "'Big Shoulders Display', sans-serif",
             fontSize: '32px',
