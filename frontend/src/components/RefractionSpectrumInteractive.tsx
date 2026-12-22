@@ -139,7 +139,16 @@ export const RefractionSpectrumInteractive: React.FC = () => {
               return (
                 <div
                   key={i}
+                  role="button"
+                  tabIndex={0}
+                  aria-pressed={isSelected}
                   onClick={() => setSelectedSpectrumIdx(i)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      setSelectedSpectrumIdx(i);
+                    }
+                  }}
                   style={{
                     display: 'flex',
                     alignItems: 'center',
