@@ -245,7 +245,15 @@ export const CognitiveCoreVisualizer: React.FC = () => {
             return (
               <div
                 key={d.id}
+                role="button"
+                tabIndex={0}
                 onClick={() => setActiveDimId(d.id)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    setActiveDimId(d.id);
+                  }
+                }}
                 style={{
                   display: 'flex',
                   alignItems: 'center',
