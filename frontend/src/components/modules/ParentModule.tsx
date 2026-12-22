@@ -1686,10 +1686,10 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
               </div>
 
               <div>
-                <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                <label htmlFor="household-risk-appetite" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                   HOUSEHOLD RISK APPETITE
                 </label>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px' }}>
+                <div id="household-risk-appetite" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px' }}>
                   {(['low', 'moderate', 'high'] as const).map((risk) => (
                     <button
                       type="button"
