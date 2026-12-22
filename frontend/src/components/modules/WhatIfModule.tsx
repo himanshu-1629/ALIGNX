@@ -440,7 +440,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <Coins size={15} color="var(--accent)" />
-                <label className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
+                <label htmlFor="annual-education-budget-range" className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
                   ANNUAL EDUCATION BUDGET
                 </label>
               </div>
@@ -450,6 +450,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             </div>
 
             <input
+              id="annual-education-budget-range"
               type="range"
               min="4"
               max="40"
@@ -470,12 +471,13 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
           <div style={{ backgroundColor: 'var(--bg-surface)', padding: '20px 22px', border: '1px solid var(--border-hairline)' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
               <MapPin size={15} color="var(--accent)" />
-              <label className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
+              <label htmlFor="target-regional-hub-select" className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
                 TARGET REGIONAL HUB
               </label>
             </div>
 
             <select
+              id="target-regional-hub-select"
               value={selectedLocation}
               onChange={(e) => setSelectedLocation(e.target.value)}
               style={{
@@ -507,12 +509,12 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
           <div style={{ backgroundColor: 'var(--bg-surface)', padding: '20px 22px', border: '1px solid var(--border-hairline)' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
               <ShieldAlert size={15} color="var(--accent)" />
-              <label className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
+              <label htmlFor="family-risk-appetite-container" className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
                 FAMILY RISK APPETITE
               </label>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '8px' }}>
+            <div id="family-risk-appetite-container" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '8px' }}>
               {(['low', 'moderate', 'high'] as const).map((lvl) => (
                 <button
                   key={lvl}
@@ -539,7 +541,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <Clock size={15} color="var(--accent)" />
-                <label className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
+                <label htmlFor="preparation-horizon-range" className="tracking-widest-mono" style={{ color: 'var(--text-secondary)' }}>
                   PREPARATION HORIZON
                 </label>
               </div>
@@ -549,6 +551,7 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
             </div>
 
             <input
+              id="preparation-horizon-range"
               type="range"
               min="12"
               max="48"
@@ -597,10 +600,11 @@ export const WhatIfModule: React.FC<WhatIfModuleProps> = ({
 
           {/* Quick Career Focus Switcher */}
           <div style={{ minWidth: '280px' }}>
-            <label className="tracking-widest-mono" style={{ fontSize: '0.65rem', color: 'var(--text-muted)', display: 'block', marginBottom: '6px' }}>
+            <label htmlFor="switch-spotlight-career-select" className="tracking-widest-mono" style={{ fontSize: '0.65rem', color: 'var(--text-muted)', display: 'block', marginBottom: '6px' }}>
               SWITCH SPOTLIGHT CAREER:
             </label>
             <select
+              id="switch-spotlight-career-select"
               value={spotlightOutcome.career.id}
               onChange={(e) => handleSelectFocused(e.target.value)}
               style={{
