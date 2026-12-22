@@ -140,7 +140,7 @@ export const ParentInvitePortal: React.FC<ParentInvitePortalProps> = ({ token })
       if (isMounted) setLoading(false);
     };
 
-    fetchInvite();
+    void fetchInvite();
     return () => {
       isMounted = false;
     };
