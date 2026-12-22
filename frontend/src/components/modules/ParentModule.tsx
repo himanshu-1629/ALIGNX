@@ -1735,10 +1735,11 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
               </div>
 
               <div>
-                <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                <label htmlFor="fill-concerns" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                   KEY PARENTAL GUIDANCE / RESTRICTIONS
                 </label>
                 <textarea
+                  id="fill-concerns"
                   rows={3}
                   value={fillConcerns}
                   onChange={(e) => setFillConcerns(e.target.value)}
