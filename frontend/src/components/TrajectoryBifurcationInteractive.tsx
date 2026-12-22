@@ -104,10 +104,10 @@ export const TrajectoryBifurcationInteractive: React.FC = () => {
 
         {/* Variable 3: Higher Studies */}
         <div>
-          <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
+          <label id="variable-03-label" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '8px' }}>
             VARIABLE 03: POSTGRAD / MS (+2 YRS)
           </label>
-          <div style={{ display: 'flex', gap: '6px' }}>
+          <div role="group" aria-labelledby="variable-03-label" style={{ display: 'flex', gap: '6px' }}>
             {[false, true].map((val) => (
               <button
                 key={String(val)}
