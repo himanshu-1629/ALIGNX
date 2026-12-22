@@ -143,7 +143,15 @@ export const Header: React.FC<HeaderProps> = ({
       >
         {/* Brand: ALIGNX . in Big Shoulders Display with Pine period */}
         <div
+          role="button"
+          tabIndex={0}
           onClick={() => onSelectView('home')}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              onSelectView('home');
+            }
+          }}
           style={{
             display: 'flex',
             alignItems: 'baseline',
