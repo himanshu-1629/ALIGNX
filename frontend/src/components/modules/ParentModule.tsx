@@ -1638,7 +1638,7 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
             <form onSubmit={handleSubmitParentResponse} style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
               <div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px' }}>
-                  <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)' }}>
+                  <label htmlFor="budget-ceiling-range" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)' }}>
                     ANNUAL TUITION & LIVING BUDGET CEILING
                   </label>
                   <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.85rem', fontWeight: 700, color: 'var(--accent)' }}>
@@ -1646,6 +1646,7 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
                   </span>
                 </div>
                 <input
+                  id="budget-ceiling-range"
                   type="range"
                   min={5}
                   max={40}
