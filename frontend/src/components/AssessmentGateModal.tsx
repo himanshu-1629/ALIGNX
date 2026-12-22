@@ -66,6 +66,9 @@ export const AssessmentGateModal: React.FC<AssessmentGateModalProps> = ({
 
   return (
     <div
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
       style={{
         position: 'fixed',
         top: 0,
@@ -82,8 +85,15 @@ export const AssessmentGateModal: React.FC<AssessmentGateModalProps> = ({
         padding: '20px'
       }}
       onClick={onClose}
+      onKeyDown={(e) => {
+        if (e.key === 'Escape') {
+          onClose();
+        }
+      }}
+      tabIndex={-1}
     >
       <div
+        role="document"
         onClick={(e) => e.stopPropagation()}
         style={{
           width: '100%',
@@ -143,6 +153,7 @@ export const AssessmentGateModal: React.FC<AssessmentGateModalProps> = ({
 
         {/* Title */}
         <h2
+          id="modal-title"
           style={{
             fontFamily: "'Big Shoulders Display', sans-serif",
             fontSize: '32px',
