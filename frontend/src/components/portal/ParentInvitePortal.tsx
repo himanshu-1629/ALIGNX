@@ -657,11 +657,11 @@ export const ParentInvitePortal: React.FC<ParentInvitePortalProps> = ({ token })
             </div>
 
             {/* Risk Tolerance */}
-            <div>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '10px' }}>
+            <fieldset style={{ border: 'none', margin: 0, padding: 0 }}>
+              <legend style={{ float: 'left', display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '10px' }}>
                 HOUSEHOLD RISK APPETITE TOWARD UNTESTED / EMERGING PATHS
-              </label>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px' }}>
+              </legend>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px', clear: 'both' }}>
                 {[
                   { id: 'low', label: 'Conservative', note: 'Standard accredited disciplines only' },
                   { id: 'moderate', label: 'Moderate', note: 'Balanced paths with clear upside' },
@@ -688,7 +688,7 @@ export const ParentInvitePortal: React.FC<ParentInvitePortalProps> = ({ token })
                   </button>
                 ))}
               </div>
-            </div>
+            </fieldset>
           </div>
 
           {/* Section 3: Geographical Preferences & Notes */}
