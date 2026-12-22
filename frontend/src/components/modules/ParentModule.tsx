@@ -1517,10 +1517,11 @@ export const ParentModule: React.FC<ParentModuleProps> = ({ onContinue, onBack, 
               </div>
 
               <div>
-                <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                <label htmlFor="parent-full-name" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
                   FULL NAME
                 </label>
                 <input
+                  id="parent-full-name"
                   type="text"
                   required
                   placeholder="e.g. Ramesh Singh"
