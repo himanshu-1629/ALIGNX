@@ -197,10 +197,11 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '24px', marginBottom: '24px' }}>
             <div>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
+              <label htmlFor="fullName" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
                 FULL NAME
               </label>
               <input
+                id="fullName"
                 type="text"
                 value={name}
                 onChange={e => handleNameChange(e.target.value)}
@@ -218,10 +219,11 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
             </div>
 
             <div>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
+              <label htmlFor="currentField" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
                 CURRENT ACADEMIC DISCIPLINE / PROGRAM
               </label>
               <input
+                id="currentField"
                 type="text"
                 value={currentField}
                 onChange={e => handleFieldChange(e.target.value)}
@@ -239,10 +241,11 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
             </div>
 
             <div>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
+              <label htmlFor="location" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
                 CURRENT LOCATION / CAMPUS
               </label>
               <input
+                id="location"
                 type="text"
                 value={location}
                 onChange={e => handleLocationChange(e.target.value)}
