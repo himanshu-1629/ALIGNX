@@ -517,8 +517,8 @@ export const searchLiveTalent = async (
   try {
     const query = (req.query.query as string) || (req.query.what as string) || 'technology';
     const location = (req.query.location as string) || (req.query.where as string) || '';
-    const page = req.query.page ? parseInt(req.query.page as string, 10) : 1;
-    const limit = req.query.limit ? parseInt(req.query.limit as string, 10) : 8;
+    const page = req.query.page ? Number.parseInt(req.query.page as string, 10) : 1;
+    const limit = req.query.limit ? Number.parseInt(req.query.limit as string, 10) : 8;
 
     const data = await adzunaService.searchJobs({
       what: query,
