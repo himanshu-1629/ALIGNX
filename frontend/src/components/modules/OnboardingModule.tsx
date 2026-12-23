@@ -260,9 +260,9 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
             </div>
           </div>
 
-          <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '12px' }}>
+          <div style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '12px' }}>
             SELECT CURRENT LIFE STAGE
-          </label>
+          </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '10px' }}>
             {[
               { id: 'class10' as LifeStage, label: 'Class 10', desc: 'Stream & foundation' },
