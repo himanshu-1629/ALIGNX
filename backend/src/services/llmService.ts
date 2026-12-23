@@ -126,7 +126,7 @@ Only output raw JSON without markdown code fences.
       });
 
       const text = response.text?.trim() || '';
-      const cleanJson = text.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
+      const cleanJson = text.replace(/^```json/, '').replace(/```$/, '').trim();
       const parsed = JSON.parse(cleanJson);
 
       const result: RecommendationExplanationResult = {
@@ -206,7 +206,7 @@ Only output raw JSON without markdown code fences.
       });
 
       const text = response.text?.trim() || '';
-      const cleanJson = text.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
+      const cleanJson = text.replace(/^```json/, '').replace(/```$/, '').trim();
       const parsed = JSON.parse(cleanJson);
 
       if (Array.isArray(parsed.milestones) && parsed.milestones.length > 0) {
