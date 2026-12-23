@@ -45,7 +45,7 @@ async function startServer() {
 
 // Start if executed directly
 if (require.main === module || !process.env.TEST_MODE) {
-  startServer();
+  void startServer();
 }
 
 export default startServer;
