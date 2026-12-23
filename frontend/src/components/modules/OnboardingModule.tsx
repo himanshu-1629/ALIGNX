@@ -355,10 +355,10 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
           </div>
 
           <div style={{ marginBottom: '24px' }}>
-            <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '12px' }}>
+            <label htmlFor="interest-areas-grid" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '12px' }}>
               SELECT KEY INTEREST AREAS
             </label>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+            <div id="interest-areas-grid" style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
               {interestOptions.map(item => {
                 const isSelected = selectedInterests.includes(item);
                 return (
@@ -377,10 +377,10 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
           </div>
 
           <div>
-            <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '12px' }}>
+            <label htmlFor="aspirational-focus-grid" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '12px' }}>
               PRIMARY ASPIRATIONAL FOCUS
             </label>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+            <div id="aspirational-focus-grid" style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
               {aspirationOptions.map(item => {
                 const isSelected = selectedAspirations.includes(item);
                 return (
