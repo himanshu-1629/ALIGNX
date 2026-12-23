@@ -304,7 +304,7 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '28px' }}>
             <div>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
-                <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)' }}>
+                <label htmlFor="annual-budget-range" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)' }}>
                   ANNUAL EDUCATION BUDGET CEILING
                 </label>
                 <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.85rem', color: 'var(--accent)', fontWeight: 600 }}>
@@ -312,6 +312,7 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
                 </span>
               </div>
               <input
+                id="annual-budget-range"
                 type="range"
                 min="2"
                 max="35"
