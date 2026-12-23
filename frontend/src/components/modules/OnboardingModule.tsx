@@ -239,10 +239,14 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
             </div>
 
             <div>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
+              <label 
+                htmlFor="current-location-input"
+                style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}
+              >
                 CURRENT LOCATION / CAMPUS
               </label>
               <input
+                id="current-location-input"
                 type="text"
                 value={location}
                 onChange={e => handleLocationChange(e.target.value)}
