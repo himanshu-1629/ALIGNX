@@ -197,10 +197,11 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '24px', marginBottom: '24px' }}>
             <div>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
+              <label htmlFor="fullName" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
                 FULL NAME
               </label>
               <input
+                id="fullName"
                 type="text"
                 value={name}
                 onChange={e => handleNameChange(e.target.value)}
@@ -218,10 +219,11 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
             </div>
 
             <div>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
+              <label htmlFor="currentField" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
                 CURRENT ACADEMIC DISCIPLINE / PROGRAM
               </label>
               <input
+                id="currentField"
                 type="text"
                 value={currentField}
                 onChange={e => handleFieldChange(e.target.value)}
@@ -239,10 +241,11 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
             </div>
 
             <div>
-              <label style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
+              <label htmlFor="location" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
                 CURRENT LOCATION / CAMPUS
               </label>
               <input
+                id="location"
                 type="text"
                 value={location}
                 onChange={e => handleLocationChange(e.target.value)}
@@ -304,7 +307,7 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '28px' }}>
             <div>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
-                <label style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)' }}>
+                <label htmlFor="budgetAnnual" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--text-secondary)' }}>
                   ANNUAL EDUCATION BUDGET CEILING
                 </label>
                 <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.85rem', color: 'var(--accent)', fontWeight: 600 }}>
@@ -312,6 +315,7 @@ export const OnboardingModule: React.FC<OnboardingModuleProps> = ({
                 </span>
               </div>
               <input
+                id="budgetAnnual"
                 type="range"
                 min="2"
                 max="35"
